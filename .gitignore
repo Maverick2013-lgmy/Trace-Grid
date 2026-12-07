@@ -40,7 +40,8 @@ desktop.ini
 *.sw?
 
 # Evidence & Private File Storage
-storage/
+/storage/
+/apps/api/storage/
 backups/
 uploads/
 tmp/
